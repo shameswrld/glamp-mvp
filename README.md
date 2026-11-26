@@ -4,7 +4,9 @@
 
 **Mokh** is a full-stack MVP for booking glamping sites. It features a guest storefront, a personal booking dashboard, and an owner panel for managing properties, units, and services.
 
-![Главная страница](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/1.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/1.png" width="100%" alt="Главная страница" />
+</p>
 
 *На скриншотах демонстрационные данные.*
 
@@ -27,11 +29,17 @@
 
 ## Скриншоты
 
-### Панель владельца
-![Панель владельца](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/2.png)
+<p align="center">
+  <b>Панель владельца</b><br/>
+  <img src="https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/2.png" width="100%" alt="Панель владельца" />
+</p>
 
-### Бронирование
-![Бронирование](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/3.png)
+<br/>
+
+<p align="center">
+  <b>Бронирование</b><br/>
+  <img src="https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/3.png" width="100%" alt="Бронирование" />
+</p>
 
 ---
 
