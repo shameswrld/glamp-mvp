@@ -27,9 +27,11 @@
 
 ## Скриншоты
 
-| Панель владельца | Бронирование |
-| :---: | :---: |
-| ![Панель владельца](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/2.png) | ![Бронирование](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/3.png) |
+### Панель владельца
+![Панель владельца](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/2.png)
+
+### Бронирование
+![Бронирование](https://raw.githubusercontent.com/shameswrld/glamp-mvp/main/3.png)
 
 ---
 
@@ -38,5 +40,38 @@
 Проект требует Node.js и PostgreSQL (проще всего поднять базу через Docker).
 
 ### 1. База данных
+
 ```bash
 docker run --name mokh-pg -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=ukrytie -p 5432:5432 -d postgres:16
+```
+
+### 2. Установка и настройка 
+cp .env.example .env
+## Укажите ваш DATABASE_URL в .env
+npm install
+
+### 3. Миграции и демо-данные
+## Если скрипт миграции не настроен, примените SQL вручную:
+## Get-Content -Raw .\drizzle\0000_init.sql | docker exec -i mokh-pg psql -U postgres -d ukrytie
+npm run seed
+
+### 4. Запуск
+npm run dev
+
+Откройте http://localhost:3000.
+
+### Демо-аккаунты
+
+## Владелец: owner@ukrytie.ru / password123
+## Гость: guest@ukrytie.ru / password123
+
+### Структура
+app/            страницы и API-маршруты (App Router)
+components/     UI: ui/* — примитивы, shared/* — общие, owner/* — кабинет владельца, guest/* — витрина
+lib/            логика: db (Drizzle), auth (сессии), shared (расчет цены, валидация)
+drizzle/        SQL-миграции
+scripts/        скрипты миграции и наполнения БД (seed)
+tests/          vitest-тесты (расчет цен, пересечение броней)
+
+### Лицензия
+## MIT, см. файл LICENSE.
